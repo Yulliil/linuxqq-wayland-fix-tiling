@@ -46,4 +46,10 @@ try {
     console.error('[qq-inject] 群成员移出并拉黑菜单加载失败:', error && error.stack || error);
 }
 
+try {
+    require('./hide-window-controls.cjs').install();
+} catch (error) {
+    console.error('[qq-inject] 隐藏窗口控制按钮加载失败:', error && error.stack || error);
+}
+
 require(original);
