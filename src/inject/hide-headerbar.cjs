@@ -8,7 +8,7 @@ const TAG = '[qq-hide-headerbar]';
 const RENDERER_PAGE = 'app://./renderer/index.html';
 
 const CSS = `
-div:has(> .window-control-area) {
+.chat-container > .window-title-bar.window-title-bar--app {
     display: none !important;
 }
 `;
