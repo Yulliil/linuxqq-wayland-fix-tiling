@@ -47,9 +47,9 @@ try {
 }
 
 try {
-    require('./hide-window-controls.cjs').install();
+    require('./hide-headerbar.cjs').install();
 } catch (error) {
-    console.error('[qq-inject] 隐藏窗口控制按钮加载失败:', error && error.stack || error);
+    console.error('[qq-inject] 隐藏标题栏加载失败:', error && error.stack || error);
 }
 
 require(original);
